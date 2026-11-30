@@ -15,9 +15,9 @@ export function About() {
       }
       intro={
         <>
-          A lot of AI work stops at a prototype in a notebook. What I enjoy is the part after —
+          A lot of AI work stops at a prototype in a notebook. What I enjoy is the part after:
           taking a repetitive business process, wrapping it in a queue and a database, and letting
-          it run unattended until someone forgets it was ever manual.
+          it run until someone forgets it was ever manual.
         </>
       }
     >
@@ -25,21 +25,21 @@ export function About() {
         <Reveal className="md:col-span-7">
           <div className="space-y-6 text-[15.5px] leading-relaxed text-muted-foreground">
             <p>
-              Most of my work sits behind the API — Python services, async workers, integrations
-              with the systems businesses already run on. I like the shape of a well-designed
-              backend: clear boundaries, honest retries, logs you can trust when something goes
-              wrong at 3am.
+              Most of my work sits behind the API: Python services, background workers, and
+              integrations with the systems businesses already run on. I like a well-designed
+              backend with clear boundaries, honest retries, and logs you can trust when something
+              goes wrong.
             </p>
             <p>
-              AI is a tool inside that. Voice agents, reasoning loops, and enrichment pipelines
-              earn their keep when they replace hours of human work per week — not when they
-              generate a nice screenshot. I care about latency, cost per run, idempotency, and how
-              the system fails, in that order.
+              AI is a tool inside that. Voice agents, SMS agents and scoring pipelines earn their
+              keep when they replace hours of human work per week. I care about how a system fails:
+              human handoff when the AI is unsure, duplicate protection, retries and testing on real
+              conversations before going live.
             </p>
             <p>
-              I&apos;ve shipped calling platforms doing hundreds of AI conversations a day, desktop
-              copilots reps actually keep open, and n8n workflows that quietly outperform
-              full-time sourcing teams. That&apos;s the work I&apos;m interested in.
+              At Axioware I&apos;ve built an AI calling platform that has placed 5,400+ calls to
+              Salesforce leads, an AI sponsorship-matching SaaS, a five-workflow n8n call and SMS
+              system, an appointment receptionist for a clinic, and a desktop call-coach prototype.
             </p>
           </div>
         </Reveal>
@@ -47,8 +47,8 @@ export function About() {
           <ul className="divide-y divide-hairline border-y border-hairline">
             {[
               ["Based in", "Pakistan · Remote"],
-              ["Working on", "Voice agents, call platforms, backend"],
-              ["Comfortable with", "0→1, production, on-call"],
+              ["Working on", "AI calling, SMS agents, backend systems"],
+              ["Comfortable with", "0 to 1 builds, production support"],
               ["Not interested in", "Chatbot demos with no path to prod"],
             ].map(([k, v]) => (
               <li

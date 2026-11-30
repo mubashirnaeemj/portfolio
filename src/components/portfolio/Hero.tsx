@@ -28,7 +28,7 @@ export function Hero() {
             transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
             className="mt-8 font-display text-[2.75rem] leading-[1.02] tracking-tight text-foreground md:text-[4.4rem]"
           >
-            AI automation engineer
+            AI automation developer
             <br />
             building intelligent systems
             <br />
@@ -81,9 +81,9 @@ export function Hero() {
             className="mt-16 grid max-w-lg grid-cols-3 gap-6 border-t border-hairline pt-8"
           >
             {[
-              { k: "Systems in production", v: "5+" },
-              { k: "AI calls / day", v: "500" },
-              { k: "APIs orchestrated", v: "20+" },
+              { k: "Axioware projects built", v: "6" },
+              { k: "AI calls placed (Salesforce-driven)", v: "5,400+" },
+              { k: "Peak calls in one day", v: "1,275" },
             ].map((m) => (
               <div key={m.k}>
                 <dt className="font-mono-tight text-[10.5px] uppercase tracking-[0.18em] text-subtle">

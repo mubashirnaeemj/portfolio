@@ -105,7 +105,7 @@ export function ArchitectureViz() {
           letterSpacing="0.14em"
           fill="oklch(0.55 0.008 286)"
         >
-          LIVE · 500 CALLS / DAY
+          LIVE · 5,400+ CALLS PLACED
         </text>
       </svg>
     </div>
@@ -114,13 +114,13 @@ export function ArchitectureViz() {
 
 type Node = { label: string; x: number; y: number; w: number; kind: "core" | "edge" };
 const NODES: Node[] = [
-  { label: "TRIGGER", x: 90, y: 80, w: 92, kind: "edge" },
-  { label: "QUEUE / CELERY", x: 250, y: 150, w: 128, kind: "core" },
-  { label: "DEEPGRAM · STT", x: 100, y: 260, w: 128, kind: "edge" },
-  { label: "OPENAI · AGENT", x: 380, y: 260, w: 128, kind: "core" },
-  { label: "ELEVENLABS · TTS", x: 240, y: 360, w: 148, kind: "edge" },
-  { label: "POSTGRES", x: 90, y: 460, w: 108, kind: "core" },
-  { label: "SALESFORCE", x: 390, y: 460, w: 120, kind: "edge" },
+  { label: "SCHEDULER · CELERY BEAT", x: 90, y: 80, w: 180, kind: "edge" },
+  { label: "QUEUE · CELERY", x: 250, y: 150, w: 132, kind: "core" },
+  { label: "ELEVENLABS · AI AGENT CALL", x: 100, y: 260, w: 198, kind: "edge" },
+  { label: "WEBHOOK · POST-CALL", x: 380, y: 260, w: 168, kind: "core" },
+  { label: "POSTGRES", x: 240, y: 360, w: 108, kind: "edge" },
+  { label: "SALESFORCE · SHEETS", x: 90, y: 460, w: 164, kind: "core" },
+  { label: "LLM · CALL SCORING", x: 390, y: 460, w: 156, kind: "edge" },
 ];
 
 const WIRES = [
