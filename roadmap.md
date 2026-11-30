@@ -1,0 +1,5 @@
+- [x] Update the Stack chips to the supplied groups.
+- [x] Update the specified Path timeline entries.
+- [x] Replace GitHub repo cards and links while keeping live embeds.
+- [x] Update Contact copy and the resume date label.
+- [ ] Replace the resume file and links with the uploaded CV.pdf (waiting for the file).

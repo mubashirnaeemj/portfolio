@@ -12,24 +12,14 @@ const EMBEDS = {
 
 const REPOS = [
   {
-    name: "ai-calling-platform",
-    desc: "Production outbound AI calling backend — FastAPI, Celery, Deepgram, ElevenLabs, Salesforce.",
+    name: "densenet121-ulcer-classifier",
+    desc: "DenseNet121 GI endoscopy classifier with Grad-CAM and a Flask + MySQL app.",
     lang: "Python",
   },
   {
-    name: "ai-sales-call-copilot",
-    desc: "Realtime call copilot for reps — Electron + Deepgram + Claude + Salesforce lookup.",
-    lang: "JavaScript",
-  },
-  {
-    name: "lead-enrichment-n8n",
-    desc: "n8n workflow — Google Places → OpenAI scoring → Twilio outreach → Salesforce.",
-    lang: "n8n",
-  },
-  {
-    name: "sign-language-realtime",
-    desc: "Realtime sign-language translation using MediaPipe + TensorFlow on CPU-only hardware.",
-    lang: "Python",
+    name: "Data-Analytics-Projects",
+    desc: "Power BI and Tableau dashboards, pandas analysis and a Selenium scraper.",
+    lang: "Jupyter Notebook",
   },
 ];
 
@@ -94,7 +84,7 @@ export function GitHubStats() {
           {REPOS.map((r, i) => (
             <Reveal key={r.name} delay={i * 0.05}>
               <a
-                href="#contact"
+                href={`https://github.com/${GH_USER}/${r.name}`}
                 className="group block rounded-2xl border border-border bg-surface/40 p-5 transition-colors hover:border-primary/40 hover:bg-surface"
               >
                 <div className="flex items-center gap-2">

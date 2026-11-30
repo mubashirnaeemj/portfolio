@@ -23,7 +23,7 @@ const LINKS = [
   },
   {
     label: "Resume",
-    value: "PDF · updated 2026",
+    value: "PDF · updated Nov 2026",
     href: resumeAsset.url,
     icon: Download,
   },
@@ -44,8 +44,8 @@ export function Contact() {
       }
       intro={
         <>
-          I&apos;m open to full-time roles and select contract engagements building AI backends,
-          voice agents, and automation platforms. Fastest reply is by email.
+          I&apos;m open to full-time roles and freelance projects building AI backends, voice agents,
+          SMS agents and automation platforms. Fastest reply is by email.
         </>
       }
     >

@@ -264,27 +264,27 @@ export const SKILL_GROUPS: {
   {
     category: "AI",
     caption: "Reasoning, voice, and vision — used in production, not demos.",
-    items: ["OpenAI", "Anthropic Claude", "ElevenLabs", "Deepgram", "TensorFlow/Keras", "DenseNet121", "Grad-CAM", "AI Agents", "Voice Agents", "Prompt Engineering"],
+    items: ["OpenAI", "Anthropic Claude", "ElevenLabs", "Deepgram", "faster-whisper", "TensorFlow/Keras", "DenseNet121", "Grad-CAM", "AI Agents", "Voice Agents", "Prompt Engineering"],
   },
   {
     category: "Automation",
     caption: "Wiring systems that would otherwise be jobs.",
-    items: ["n8n", "Zapier", "Celery Workflows", "Event-driven Pipelines", "Retry & Idempotency"],
+    items: ["n8n", "Zapier", "Google Apps Script", "Celery Workflows", "Webhooks", "Retries & Error Handling"],
   },
   {
     category: "Backend",
     caption: "APIs and services that stay up under real traffic.",
-    items: ["Python", "FastAPI", "Flask", "REST APIs", "PostgreSQL", "MySQL", "Redis", "Async I/O"],
+    items: ["Python", "FastAPI", "Flask", "REST & GraphQL APIs", "PostgreSQL", "pgvector", "MySQL", "Redis", "Supabase", "Async I/O"],
   },
   {
     category: "Integrations",
     caption: "The unglamorous glue that makes automations useful.",
-    items: ["Salesforce", "Twilio", "Google Sheets", "Google Places", "OpusClip", "Webhooks"],
+    items: ["Salesforce", "Twilio", "Monday.com", "GoHighLevel", "Calendly", "Zurili", "Google Sheets", "Dropbox", "Airtable", "Close.com", "OpusClip"],
   },
   {
     category: "Infrastructure",
     caption: "Shipping, running, and observing systems in the wild.",
-    items: ["Docker", "Railway", "GitHub Actions", "Linux", "Logging & Alerts"],
+    items: ["Railway", "GitHub Actions", "Git"],
   },
   {
     category: "Client & Desktop",
@@ -302,17 +302,17 @@ export const TIMELINE: {
 }[] = [
   {
     year: "2026 —",
-    title: "AI Automation Engineer",
+    title: "AI Automation Developer",
     place: "Axioware",
     tag: "Now",
-    body: "Building production AI systems for sales and operations teams at Axioware — outbound calling platforms, live call copilots, lead enrichment pipelines, and the backends behind them.",
+    body: "Building production AI systems for sales and operations teams: an AI calling and call-scoring platform, an AI sponsorship-matching SaaS, n8n call and SMS automation, a clinic appointment receptionist, and the backends behind them.",
   },
   {
     year: "2025 – 2026",
     title: "Final Year Project — AI Ulcer Classification",
     place: "University",
     tag: "Capstone",
-    body: "Designed and shipped a full-stack endoscopic diagnostic tool: fine-tuned DenseNet121 behind a Flask API, Grad-CAM explainability, MySQL + role-based portals, and an n8n reporting workflow. Validated with 14 clinicians.",
+    body: "Designed and shipped a full-stack endoscopic diagnostic tool: a fine-tuned DenseNet121 behind a Flask app, Grad-CAM explainability, MySQL with doctor and admin portals, and an n8n reporting workflow.",
   },
   {
     year: "2024 – 2025",
@@ -322,17 +322,17 @@ export const TIMELINE: {
     body: "Interned in the IT department at one of Pakistan's largest textile manufacturers. Supported and built internal software systems that teams relied on day-to-day.",
   },
   {
-    year: "2023 – 2024",
+    year: "Nov 2024 – Feb 2025",
     title: "Lead — AI Student Club",
     place: "University",
     tag: "Community",
-    body: "Ran workshops on applied ML, agents, and backend engineering. Mentored juniors through their first end-to-end projects.",
+    body: "Lead Member of the AI Student Club. Led a 5-person team building a sign-language recognition system and ran Python, SQL and ML workshops for 20+ students.",
   },
   {
     year: "2022 – 2026",
     title: "B.S. Artificial Intelligence",
-    place: "Pakistan",
+    place: "SMIU, Karachi",
     tag: "Education",
-    body: "Focused on machine learning, neural networks, and applied AI — plus the engineering the syllabus wouldn't teach: production APIs, integrations, and infrastructure.",
+    body: "Focused on machine learning, neural networks, and applied AI — plus the engineering the syllabus wouldn't teach: production APIs, integrations, and infrastructure. CGPA 3.05.",
   },
 ];
