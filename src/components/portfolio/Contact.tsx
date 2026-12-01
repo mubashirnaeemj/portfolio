@@ -1,6 +1,5 @@
 import { Section, Reveal } from "./primitives";
 import { Mail, Linkedin, Github, ArrowUpRight, Download } from "lucide-react";
-import resumeAsset from "../../assets/resume.pdf.asset.json";
 
 const LINKS = [
   {
@@ -24,7 +23,7 @@ const LINKS = [
   {
     label: "Resume",
     value: "PDF · updated Nov 2026",
-    href: resumeAsset.url,
+    href: "/Mubashir_Naeem_CV.pdf",
     icon: Download,
   },
 ];
@@ -58,7 +57,7 @@ export function Contact() {
                 href={l.href}
                 target={l.href.startsWith("http") || l.label === "Resume" ? "_blank" : undefined}
                 rel="noreferrer"
-                download={l.label === "Resume" ? "Mubashir-Naeem-Resume.pdf" : undefined}
+                download={l.label === "Resume" ? "Mubashir_Naeem_CV.pdf" : undefined}
                 className="group flex items-center justify-between bg-background p-8 transition-colors hover:bg-surface/70"
               >
                 <div className="flex items-center gap-5">

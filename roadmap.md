@@ -2,4 +2,4 @@
 - [x] Update the specified Path timeline entries.
 - [x] Replace GitHub repo cards and links while keeping live embeds.
 - [x] Update Contact copy and the resume date label.
-- [ ] Replace the resume file and links with the uploaded CV.pdf (waiting for the file).
+- [x] Add Mubashir_Naeem_CV.pdf to the public files and connect every resume download link.

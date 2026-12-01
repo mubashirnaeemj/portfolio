@@ -1,7 +1,6 @@
 import { motion } from "motion/react";
 import { ArrowUpRight, Download } from "lucide-react";
 import { ArchitectureViz } from "./ArchitectureViz";
-import resumeAsset from "../../assets/resume.pdf.asset.json";
 
 export function Hero() {
   return (
@@ -63,10 +62,10 @@ export function Hero() {
               />
             </a>
             <a
-              href={resumeAsset.url}
+              href="/Mubashir_Naeem_CV.pdf"
               target="_blank"
               rel="noreferrer"
-              download="Mubashir-Naeem-Resume.pdf"
+              download="Mubashir_Naeem_CV.pdf"
               className="group inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-[13.5px] font-medium text-foreground transition-colors hover:border-primary/40 hover:text-primary"
             >
               <Download size={14} />
