@@ -11,13 +11,8 @@ export function Projects() {
       id="work"
       index="03"
       label="Selected work"
-      title="Five systems, running in production."
-      intro={
-        <>
-          Each of these solved a specific problem for a real operator. Below: what was broken, how
-          it was rebuilt, and the shape of the system underneath.
-        </>
-      }
+      title="Systems I've built."
+      intro="Work from my time at Axioware, plus my final year project. Client names are kept private. Each card shows the problem, how it was solved, and the shape of the system."
     >
       <div className="space-y-24 md:space-y-32">
         {PROJECTS.map((p, i) => (

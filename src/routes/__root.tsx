@@ -96,8 +96,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Mubashir Naeem Janjua — AI Automation Engineer" },
       { name: "twitter:description", content: "AI automation engineer building production voice agents, backend systems, and workflow automations for real business operations." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e97a25a8-7b43-421d-8b98-99ea99220d70/id-preview-29d197b9--e0caf0a3-413b-4d14-bbc3-d7d2f91b0303.lovable.app-1783881578082.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e97a25a8-7b43-421d-8b98-99ea99220d70/id-preview-29d197b9--e0caf0a3-413b-4d14-bbc3-d7d2f91b0303.lovable.app-1783881578082.png" },
     ],
     links: [
       {

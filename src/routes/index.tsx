@@ -4,12 +4,20 @@ import { Portfolio } from "@/components/portfolio/Portfolio";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Mubashir Naeem Janjua — AI Automation Engineer" },
+      { title: "Mubashir Naeem Janjua — AI Automation Engineer Portfolio" },
       {
         name: "description",
         content:
-          "AI automation engineer building production voice agents, backend systems, and workflow automations for real business operations.",
+          "Explore Mubashir Naeem Janjua's AI automation portfolio, including voice systems, call scoring, business workflows, and explainable medical AI.",
       },
+      { property: "og:title", content: "Mubashir Naeem Janjua — AI Automation Engineer Portfolio" },
+      {
+        property: "og:description",
+        content:
+          "Explore Mubashir Naeem Janjua's AI automation portfolio, including voice systems, call scoring, business workflows, and explainable medical AI.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Portfolio,
